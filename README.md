@@ -11,6 +11,10 @@ HVAC equipment RFQ (Request for Quote) management via MCP for Claude Desktop.
 - **Get and compare quotes** from multiple distributors
 - **Simulate quotes** for testing workflows
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/marceausolutions-hvac-quotes-mcp).
+
 ## Installation
 
 ```bash
